@@ -1,0 +1,12 @@
+.hero { text-align: center; padding: 3rem 0 2rem; }
+.title { font-size: 2rem; margin-bottom: 0.75rem; }
+.ctaArea { margin-top: 1.25rem; }
+.ctaButton {
+display: inline-block;
+padding: 0.7rem 1.1rem;
+background: #111;
+color: #fff;
+text-decoration: none;
+border-radius: 10px;
+}
+.ctaButton:hover { opacity: 0.95; }
